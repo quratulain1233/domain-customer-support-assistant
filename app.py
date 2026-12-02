@@ -18,7 +18,7 @@ st.title("🤖 GPT-2 Domain-Specific AI Assistant")
 st.write("Ask a question and get an AI-generated response.")
 
 # Replace with your Hugging Face username and model repository
-MODEL_REPO = "YOUR_USERNAME/gpt2-domain-assistant"
+MODEL_REPO = "qurrat99/domain-customer-support-assistant"
 
 # -----------------------------
 # Load Model
