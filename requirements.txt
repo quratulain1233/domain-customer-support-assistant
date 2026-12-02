@@ -6,4 +6,4 @@ peft
 accelerate
 safetensors
 huggingface_hub
-
+tokenizers
